@@ -1,0 +1,10 @@
+{
+  "name": "jadwal-ajar",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Penyusun jadwal mengajar otomatis untuk pesantren dan kampus. Mendukung Arab (RTL), Indonesia, Inggris.",
+  "type": "module",
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "author": "Halim Faqihuddin Annasr"
+}
